@@ -1,0 +1,43 @@
+{
+  "name": "dsh-webscrape",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness permanent plugin: a web_scrape model tool that fetches any HTTP(S) URL with SSRF guards (loopback/private/link-local IPs blocked, size and redirect caps) and returns the page title, main-content Markdown or plain text, and an extracted link list. Also registers itself as the ctx.web fetch provider.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "web",
+    "scrape",
+    "fetch"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arthu77/dsh-webscrape.git"
+  },
+  "homepage": "https://github.com/Arthu77/dsh-webscrape",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-tools": "*"
+  }
+}

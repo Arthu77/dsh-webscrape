@@ -1,0 +1,6 @@
+# dsh-webscrape bundle patch: one insert registering the host-only plugin.
+# The live row for THIS deployment lives in the profile's own cordis.patch.yml;
+# this file exists so `dsh plugin add` reconciles the same row automatically.
+- insert:
+    - id: tool-webscrape
+      name: 'dsh-webscrape'
